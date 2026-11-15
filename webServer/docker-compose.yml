@@ -9,6 +9,8 @@ services:
         target: /app # container directory
     ports:
       - "8001:80"  # host:container
+    depends_on:
+      - mongo
 
   website:
     image: nginx:alpine

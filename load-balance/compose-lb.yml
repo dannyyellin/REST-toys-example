@@ -1,4 +1,3 @@
-version: '3'  # version of compose format
 services:
   toys-svr1:
     build: ../webServer/app   # use same app as in webServer build;  path is relative to current directory

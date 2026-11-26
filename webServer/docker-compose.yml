@@ -1,5 +1,3 @@
-version: '3'  # version of compose format
-
 services:
   toys-robust:
     build: app  # path is relative to current directory

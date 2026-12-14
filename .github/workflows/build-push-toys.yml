@@ -1,7 +1,6 @@
 name: Build and push toys Docker image
 on:
-# comment out next line so do not build on each push of other workloads.  Uncomment when using
-#  push:
+  push:
   workflow_dispatch:
 jobs:
   build:

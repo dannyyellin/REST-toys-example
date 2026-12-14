@@ -71,7 +71,7 @@ jobs:
     - name: Debug network
       run: |
         docker network inspect test-network
-        docker exec toys-robust ping -c 2 mongo
+        docker exec toys-robust python -c "import socket; socket.create_connection(('mongo', 27017), timeout=5); print('Connected to mongo!')"
     # 4. set up python and pytest environment
     - name: Checkout
       uses: actions/checkout@v7

@@ -1,4 +1,3 @@
-FROM python:alpine3.17
 WORKDIR ./app
 RUN pip install flask
 RUN pip install flask_restful

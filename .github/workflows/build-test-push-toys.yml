@@ -33,7 +33,7 @@ jobs:
     - name: Pull mongo image from dockerhub
       run: docker pull mongo:latest
     - name: run mongo in container
-      run: docker run -d -p 27017:27017 --name mongo --network test-network mongo:latest
+      run: docker run -d --name mongo --network test-network mongo:latest
     - name: Check if MongoDB container is running
       run: docker ps -a
     - name: Check MongoDB logs
